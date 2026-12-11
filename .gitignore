@@ -1,0 +1,7 @@
+# Compiled Binaries
+*.o
+*.out
+*.exe
+
+# Build directories
+/build/
