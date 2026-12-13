@@ -10,7 +10,7 @@ int linear_search(const int dizi[], int n, int hedef) {
 	
 	int i = 0;
 
-	while (i < hedef) {
+	while (i < n) {
 		
 	if (dizi[i] == hedef) {
 	return i;
@@ -27,7 +27,7 @@ int main(void) {
 	
 	int n = sizeof(dizi) / sizeof(dizi[0]);
 
-	int aranan = 66;
+	int aranan = 77;
 	int indeks = linear_search(dizi, n, aranan);
 
 	if(indeks != -1) {
